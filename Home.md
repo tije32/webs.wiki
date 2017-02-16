@@ -1,10 +1,11 @@
-# webs
-o	http://www.moncomic.com/es/ 
-o	http://mytopbcn.com/
-o	http://jfdlimpiezas.com/
-o	http://www.jobarcelona.com/
-o	http://jobtalentpoint.com/
-o	http://www.lamediainglesa.com/
-o	http://www.ceramicasitalianas.com/
-o	http://cediv.cat/ca
-o	http://www.accesfluid.com/
+# PROYECTOS WEB
+* http://www.moncomic.com/es/ 
+* http://mytopbcn.com/	
+* http://jfdlimpiezas.com/
+* http://www.jobarcelona.com/
+* http://jobtalentpoint.com/
+* http://www.lamediainglesa.com/
+* http://www.ceramicasitalianas.com/
+* http://cediv.cat/ca
+* http://www.accesfluid.com/
+	
