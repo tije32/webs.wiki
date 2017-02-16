@@ -1,6 +1,6 @@
 # PROYECTOS WEB
+### Algunos de los proyectos en los que he participado.
 * http://www.moncomic.com/es/ 
-* http://mytopbcn.com/	
 * http://jfdlimpiezas.com/
 * http://www.jobarcelona.com/
 * http://jobtalentpoint.com/
